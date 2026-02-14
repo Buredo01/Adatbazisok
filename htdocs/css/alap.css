@@ -1,0 +1,94 @@
+html {
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-attachment: scroll;
+    color: rgb(224 243 154);
+}
+
+body {
+    background-color: rgba(96, 81, 81, 0.78);
+    border: 1px solid black;
+    border-radius: 15px;
+    text-align: center;
+    padding-bottom: 1%;
+}
+
+p{
+    margin:2px;
+}
+
+form div{
+    padding: 1%;
+}
+
+.valasz{
+    text-align: center;
+    display: inline-block;
+    margin:5px;
+}
+.menu {
+    background-color: rgba(51, 51, 51, 0.7);
+    overflow: hidden;
+    padding: 8px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.menu .menu-link {
+    display: inline-block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu .menu-link:hover {
+    background-color: rgba(221, 221, 221, 0.3);
+    color: black;
+}
+
+button:not(.menu a),
+a:not(.menu .menu-link),
+input[type="button"],
+input[type="submit"] {
+    margin: 1px;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #a0a56c;
+    color: #1f1f1f;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+button:not(.menu a):hover,
+a:not(.menu .menu-link):hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: #7d824e;
+}
+
+.login {
+    padding: 1%;
+}
+
+input {
+    margin: 1px;
+}
+
+table {
+    margin: 0 auto;
+    width: 80%;
+    background-color: rgba(96, 81, 81, 0.8);
+}
+
+td, th {
+    padding: 0.2%;
+    text-align: left;
+}
+
+tr:not(.gombok):nth-child(even) {
+    background-color: rgba(200, 200, 200, 0.5);
+}
